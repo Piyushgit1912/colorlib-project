@@ -1,0 +1,113 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+   }
+
+body{
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    /* overflow-x: hidden; */
+    background-image: url(https://img.freepik.com/premium-photo/perfect-beach-sunset-relaxation-pool-luxurious-beachfront-hotel-resort-sunset-light-perfect_663265-2682.jpg);
+    background-repeat: no-repeat;
+     background-size: contain;
+    /* position: relative top  fixed;
+    z-index: 1; */
+}
+.container{
+    /* background-image:url(https://img.freepik.com/premium-photo/perfect-beach-sunset-relaxation-pool-luxurious-beachfront-hotel-resort-sunset-light-perfect_663265-2682.jpg); */
+    background-repeat: no-repeat; background-size: cover;
+    height: 97vh;
+    width: 100%;
+     border: #343a40 2px solid;
+     position: relative;
+     
+     z-index: +1;
+}
+.logo{
+    padding-left: 60px; padding-top: 25px;
+     width: 45%;
+      height: 100%;
+}
+.header{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    height: 100px;
+   
+}
+.header div{
+    background-color: transparent;
+    font-weight: bold;
+    color: #343a40;
+    height: 100PX;
+     color: white;
+}
+.menu{
+    width: 55%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    font-size: 15px;
+}
+.menu a{
+     color: rgb(237, 237, 230); text-decoration: none;
+}
+.menu a:hover{
+    color: white;
+   transition: 0.2s ease-in-out; transform: scale(1.09);
+}
+.content{
+     height: 500px; display: flex; align-items: center; flex-direction: column; justify-content: center;
+     color: rgb(255, 255, 255); font-size: 10px;
+     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.learnmore{
+    color: rgb(255, 255, 255);background-color: transparent;box-shadow: 1px 1px 1px 1px blue; 
+    border: 1px solid white;
+}
+.learnmore:hover{
+    color: black; background-color: white; transition: 0.2s ease-in-out; ;
+}
+.checkin{
+    width: 93%; height: 150px; border: 2px solid black;
+    margin-bottom: -100px; color: whitesmoke; margin-left: 50px;
+      display: flex; justify-content: space-around; align-items: center; 
+       box-shadow: 5px 5px 5px grey;
+      background-color:rgb(44, 45, 45);
+    
+}
+.checkin div{
+    height:100%; width: 20%;
+    text-align: center;
+    font-size: small; font-family: Verdana, Geneva, Tahoma, sans-serif;
+     display: flex; align-items: center; flex-direction: column; justify-content: center;}
+
+p{
+    color: rgb(163, 162, 162);
+}
+
+.secondpage{
+    height: 200vh; width: 100%; 
+    background-color: rgb(249, 249, 249); border: 2px solid rgb(248, 154, 154);
+}
+.img-clm-1{
+    /* display: flex;align-items: center; */
+    height: 100%; width: 50%; 
+}
+.logo-1{
+    height: 50%; width: 90%;
+    display: flex; align-items: center; justify-content: center; flex-direction: column; text-align: center;
+    background-color: #fff;
+}
+.img-1{
+    gap: 20px;
+    height: 45%; width: 90%;
+    background-image: url(./Screenshot\ 2025-10-23\ 233048.png);
+    background-size: cover; background-repeat: no-repeat;
+   
+}
+.img-clm-1:hover .logo-1{
+    transition: 0.3s ease-in-out;
+    color: white; background-color: black;
+}
